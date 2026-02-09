@@ -203,7 +203,7 @@ Data Engineering Team – Acespire Consulting
 
 ## 📜 License
 
-Internal use only – Acespire Consulting
+Internal use only
 
 ---
 
